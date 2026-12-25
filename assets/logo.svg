@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="AgentPassport">
+  <rect width="128" height="128" rx="24" fill="#0b1220"/>
+  <path d="M64 16 104 30v34c0 24-16 42-40 50-24-8-40-26-40-50V30L64 16z" fill="#10b981"/>
+  <path d="M64 26 94 37v27c0 18-12 32-30 39-18-7-30-21-30-39V37L64 26z" fill="#0b1220"/>
+  <path d="M46 64l12 12 24-26" fill="none" stroke="#10b981" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

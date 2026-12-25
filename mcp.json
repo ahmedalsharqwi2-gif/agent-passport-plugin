@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "gate": {
+      "type": "stdio",
+      "command": "python3",
+      "args": ["${PLUGIN_ROOT}/server/passport_mcp.py"],
+      "env": {
+        "AGENT_PASSPORT_URL": "${AGENT_PASSPORT_URL}",
+        "AGENT_PASSPORT_TOKEN": "${AGENT_PASSPORT_TOKEN}"
+      }
+    }
+  }
+}

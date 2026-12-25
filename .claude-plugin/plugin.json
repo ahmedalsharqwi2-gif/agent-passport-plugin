@@ -1,0 +1,33 @@
+{
+  "name": "agent-passport",
+  "version": "2.0.0",
+  "description": "Make your agent ask before it acts: scoped, short-lived approvals you give from your phone, checked right before the step, with every decision in a hash-chained audit log on a server the agent cannot touch.",
+  "author": {
+    "name": "Ahmed Alsharqwi",
+    "email": "info@mongezai.online"
+  },
+  "homepage": "https://agent-passport-api.alsharqwi4.workers.dev",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/agent-passport-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["agent-passport", "approval", "human-in-the-loop", "agent-authorization", "audit-log", "mcp"],
+  "logo": "assets/logo.svg",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "AGENT_PASSPORT_TOKEN": {
+        "type": "string",
+        "title": "Agent token",
+        "description": "The token your AgentPassport owner created for this agent. It can ask for approvals, check them and log actions, and it cannot approve anything."
+      },
+      "AGENT_PASSPORT_URL": {
+        "type": "string",
+        "title": "API URL",
+        "description": "Base URL of the AgentPassport API. Leave empty to use the hosted service.",
+        "default": "https://agent-passport-api.alsharqwi4.workers.dev"
+      }
+    },
+    "required": ["AGENT_PASSPORT_TOKEN"]
+  }
+}

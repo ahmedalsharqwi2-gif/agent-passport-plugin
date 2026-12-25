@@ -1,0 +1,17 @@
+# Copy to wrangler.toml, fill in your account id and the D1 database id, then:
+#   wrangler d1 execute agent-passport --remote --file schema.sql
+#   wrangler secret put SIGNING_KEY     # 32+ random bytes
+#   wrangler secret put ADMIN_TOKEN     # a long random string
+#   wrangler deploy
+name = "agent-passport-api"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+PUBLIC_BASE = "https://agent-passport-api.<your-subdomain>.workers.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "agent-passport"
+database_id = "your-d1-database-id"
